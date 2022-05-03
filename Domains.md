@@ -1,5 +1,7 @@
 This is our domain documentation. It will explain how to purchase and set up your domain. You can buy your domain wherever you chose. However, to use our services you do need a domain. We can also set custom Hostnames as well to redirect to and from your domain. 
 
+After you have picked a domain, you can click [``here``](https://worldesports.app) to purchase our software solutions. 
+
 1. ### [Godaddy Domains](https://www.godaddy.com/en-ca/domains)
 2. ### [Namecheap Domains](https://www.namecheap.com/domains/)
 3. ### [Domain.com Domains](https://websitesetup.org/visit/domains/domaincom/)
