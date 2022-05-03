@@ -4,6 +4,8 @@ Depending on your data load, size, the size of RAM, and storage, we have several
 
 We also offer [`Windows`](https://www.microsoft.com/en-us/windows?r=1) Hosting [`here`](https://worldesports.app/hosting/windows)
 
+Internal Navigation (there is a custom sidebar on right near the top)<br></br>
+
 * > [[emails | Emails]] |
 
 * > [[domains | Domains]] |
