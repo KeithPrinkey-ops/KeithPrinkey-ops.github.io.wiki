@@ -1,0 +1,1 @@
+This is our domain documentation. It will explain how to purchase and set up your domain
