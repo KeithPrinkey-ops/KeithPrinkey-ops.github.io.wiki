@@ -15,7 +15,7 @@ After you have picked a domain, you can click [``here``](https://worldesports.ap
 
 <br>
 <br>
-
+Internal Navigation (there is a customer sidebar to the right)
 * > [[emails | Emails]] | 
 * > [[domains | Domains]] 
 * >[[hosting | Hosting]] 
