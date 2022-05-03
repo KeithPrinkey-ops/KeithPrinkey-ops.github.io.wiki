@@ -1,0 +1,1 @@
+Use this page to determine what kind of hosting you or your business may need or require. With time there will be descriptions of each type of hosting environment available to you. 
