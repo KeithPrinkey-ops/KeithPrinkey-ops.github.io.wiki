@@ -13,11 +13,10 @@ After you have picked a domain, you can click [``here``](https://worldesports.ap
 9. ### [123-Reg Domains](https://www.123-reg.co.uk/)
 10. ### [Blue Host Domains](https://websitesetup.org/visit/domain/bluehost/)
 
+<br>
+<br>
 
-* > [[emails | Emails]] |
-
-* > [[domains | Domains]] |
-
-* > [[hosting | Hosting]] |
-
-* > [[home | Home]]
+* > [[emails | Emails]] | 
+* > [[domains | Domains]] 
+* >[[hosting | Hosting]] 
+* >[[home | Home]]
