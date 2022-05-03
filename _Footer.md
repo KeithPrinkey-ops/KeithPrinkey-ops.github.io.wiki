@@ -1,1 +1,1 @@
-World eSports LLC @ 2019
+&copy; 2022 World eSports LLC
